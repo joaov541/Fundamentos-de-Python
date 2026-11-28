@@ -1,5 +1,14 @@
 #14) Faça um programa receba dois valores e imprima qual é o maior número digitado.
 
+print()
+print()
+print("|*******************************|")
+print("|         Maior ou menor        |")
+print("|          VERSÃO 1.0           |")
+print("|*******************************|")
+print()
+print()
+
 numero1 = int(input("Digite o primeiro número: "))
 numero2 = int(input("Digite o segundo número: "))
 
