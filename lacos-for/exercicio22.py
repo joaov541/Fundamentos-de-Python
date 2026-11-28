@@ -9,8 +9,11 @@ print("|*******************************|")
 print()
 print()
 
-for numero in range(1, 51, 2):
-    print(numero)
+#for numero in range(1, 51, 2):
+ #   print(numero)
 
+for x in range(0, 51) :
+    if x % 2 == 1:
+        print(f"Número ímpar: {x}")
 print()
 print("Fim do programa")

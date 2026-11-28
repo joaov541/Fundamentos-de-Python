@@ -13,7 +13,7 @@ print()
 
 total = 0
 
-for i in range(15):
+for i in range(3):
     n = int(input("Digite um número: "))
     total = total + n
     

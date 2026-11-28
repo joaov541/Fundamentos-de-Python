@@ -1,5 +1,9 @@
 #24) Faça um programa que imprima na tela a tabuada de 1 a 10.
 
+#Limpa tela no python
+import os
+os.system("cls" if os.name == "nt" else "clear")
+
 print()
 print()
 print("|*******************************|")
